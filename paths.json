@@ -1,10 +1,10 @@
 {
   "mappings": [
-    "/content/aem-boilerplate/:/",
-    "/content/aem-boilerplate/configuration:/.helix/config.json",
-    "/content/aem-boilerplate/metadata:/metadata.json"
+    "/content/chiki-eds-site/:/",
+    "/content/chiki-eds-site/configuration:/.helix/config.json",
+    "/content/chiki-eds-site/metadata:/metadata.json"
   ],
   "includes": [
-    "/content/aem-boilerplate/"
+    "/content/chiki-eds-site/"
   ]
 }
